@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mallory-math REPL</title>
+    <meta name="description" content="A zero-install browser REPL for mallory-math -- parse, evaluate, differentiate, simplify, and solve symbolic expressions. Everything runs locally, nothing is sent anywhere." />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>mallory-math REPL</h1>
+        <p class="lede">
+          Parse, evaluate, differentiate, simplify, and solve symbolic expressions.
+          <strong>Everything runs locally in your browser -- nothing is sent anywhere.</strong>
+        </p>
+      </header>
+
+      <section class="input-row">
+        <label for="expr-input">Expression</label>
+        <input id="expr-input" type="text" autocomplete="off" spellcheck="false" placeholder="e.g. sin(x)^2 + cos(x)^2" />
+        <label for="variable-input">Variable</label>
+        <input id="variable-input" type="text" autocomplete="off" spellcheck="false" size="4" placeholder="x" />
+      </section>
+
+      <section class="presets" id="presets" aria-label="Example expressions"></section>
+
+      <p id="error" class="error" hidden></p>
+
+      <section id="results" class="results"></section>
+
+      <section class="share-row">
+        <button id="share-button" type="button">Copy shareable link</button>
+        <span id="share-status" class="share-status" aria-live="polite"></span>
+      </section>
+
+      <footer>
+        <p>
+          Built on <a href="https://github.com/johnhenry/mallory" target="_blank" rel="noopener">mallory-math</a> --
+          pure TypeScript, zero dependencies, a modern port of the Mallory ActionScript library.
+        </p>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
