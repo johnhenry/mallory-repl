@@ -1,11 +1,11 @@
 /**
- * Pure wiring over mallory-math's Symbolic API -- parse once, then derive
+ * Pure wiring over @johnhenry/math's Symbolic API -- parse once, then derive
  * every panel (LaTeX render, simplified form, derivative, numeric
  * evaluation, solve) from that one Expr, so a parse error surfaces once
  * instead of five separate try/catches each re-parsing the same string.
  * Kept free of any DOM/UI concern so it's directly testable.
  */
-import { Symbolic } from "mallory-math";
+import { Symbolic } from "@johnhenry/math";
 
 export interface AnalysisResult {
   ok: boolean;

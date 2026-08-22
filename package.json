@@ -1,8 +1,8 @@
 {
-  "name": "mallory-repl",
+  "name": "math-repl",
   "version": "1.0.0",
   "private": true,
-  "description": "Zero-install browser REPL for mallory-math -- parse, evaluate, differentiate, simplify, and solve symbolic expressions, entirely client-side.",
+  "description": "Zero-install browser REPL for @johnhenry/math -- parse, evaluate, differentiate, simplify, and solve symbolic expressions, entirely client-side.",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "katex": "^0.18.4",
-    "mallory-math": "^0.11.0"
+    "@johnhenry/math": "^0.15.0"
   },
   "devDependencies": {
     "serve": "^14.2.6",
